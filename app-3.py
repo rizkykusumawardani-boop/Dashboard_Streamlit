@@ -8,7 +8,7 @@ cabang = pd.read_excel("13. Data Penjualan (Latihan).xlsx", sheet_name="Dimensi 
 #Menggabungkan Dataset
 data = fakta.merge(waktu, on="ID Waktu")
 data = data.merge(produk, on="ID Produk")
-data = data.merge(cabang, on="ID_Cabang")
+data = data.merge(cabang, on="ID Cabang")
 #Desain halaman utama BI Dashboard
 st.set_page_config(page_title="Dashboard Penjualan",layout="wide")
 st.title("Dashboard Penjualan")
