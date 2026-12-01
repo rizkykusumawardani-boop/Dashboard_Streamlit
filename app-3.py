@@ -5,10 +5,9 @@ import plotly.express as px
 from pathlib import Path
 
 #Pengaturan Halaman
-st.image("p.webp", width=150)
-st.set_page_config(page_title="Dashboard Penjualan",layout="wide")
-st.title("Dashboard Penjualan")
-st.caption("Sales Performance Analysis | Januari–Juni 2026")
+col1, col2 = st.columns([1, 8])
+with col1:st.image("logo.png", width=100)
+with col2:st.title("Dashboard Penjualan")st.caption("Sales Performance Analysis | Januari–Juni 2026")
 
 #Membaca data excel
 file = Path(__file__).parent / "13. Data Penjualan (Latihan).xlsx"
