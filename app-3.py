@@ -5,12 +5,8 @@ import plotly.express as px
 from pathlib import Path
 
 #Pengaturan Halaman
-col1, col2 = st.columns([1, 8])
-with col1:
-    st.image("p.webp", width=100)
-with col2:
-    st.title("Dashboard Penjualan")
-    st.caption("Sales Performance Analysis | Januari–Juni 2026")
+st.title("Dashboard Penjualan")
+st.caption("Sales Performance Analysis | Januari–Juni 2026")
 
 #Membaca data excel
 file = Path(__file__).parent / "13. Data Penjualan (Latihan).xlsx"
@@ -28,6 +24,7 @@ def load_data():
 data = load_data()
 
 #Membuat Filter Dashboard
+st.sidebar.image("p.webp", width=120)
 st.sidebar.header("Filter Dashboard")
 pilih_cabang = st.sidebar.selectbox("Pilih Cabang",["Semua"] + sorted(data["Nama_Cabang"].unique().tolist()))
 pilih_kategori = st.sidebar.selectbox("Pilih Kategori",["Semua"] + sorted(data["Kategori"].unique().tolist()))
