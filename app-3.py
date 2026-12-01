@@ -1,10 +1,10 @@
 import streamlit as st
 import pandas as pd
 # Memanggil Dataset
-fakta = pd.read_excel("/content/13. Data Penjualan (Latihan).xlsx", sheet_name="Fakta Penjualan")
-waktu = pd.read_excel("/content/13. Data Penjualan (Latihan).xlsx", sheet_name="Dimensi Waktu")
-produk = pd.read_excel("/content/13. Data Penjualan (Latihan).xlsx", sheet_name="Dimensi Produk")
-cabang = pd.read_excel("/content/13. Data Penjualan (Latihan).xlsx", sheet_name="Dimensi Cabang")
+fakta = pd.read_excel("13. Data Penjualan (Latihan).xlsx", sheet_name="Fakta Penjualan")
+waktu = pd.read_excel("13. Data Penjualan (Latihan).xlsx", sheet_name="Dimensi Waktu")
+produk = pd.read_excel("13. Data Penjualan (Latihan).xlsx", sheet_name="Dimensi Produk")
+cabang = pd.read_excel("13. Data Penjualan (Latihan).xlsx", sheet_name="Dimensi Cabang")
 #Menggabungkan Dataset
 data = fakta.merge(waktu, on="ID_Waktu")
 data = data.merge(produk, on="ID_Produk")
