@@ -5,6 +5,7 @@ import plotly.express as px
 from pathlib import Path
 
 #Pengaturan Halaman
+st.image("p.webp", width=150)
 st.set_page_config(page_title="Dashboard Penjualan",layout="wide")
 st.title("Dashboard Penjualan")
 st.caption("Sales Performance Analysis | Januari–Juni 2026")
