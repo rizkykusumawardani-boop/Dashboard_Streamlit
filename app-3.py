@@ -70,7 +70,12 @@ with col1:
 with col2:
     st.subheader("Penjualan per Produk")
     st.caption("Dalam juta rupiah")
-    fig2 = px.bar(per_produk,x="Nama Produk",y="Penjualan (Juta)",text="Penjualan (Juta)")
+    fig2 = px.bar(per_produk,x="Nama Produk",y="Penjualan (Juta)",text="Penjualan (Juta)",color_discrete_sequence=[
+        "#2563EB",
+        "#059669",
+        "#F59E0B",
+        "#9333EA",
+        "#DC2626")
     fig2.update_traces(marker_color="#4389cc",texttemplate="%{text:.1f}",textposition="outside",cliponaxis=False)
     fig2.update_layout(height=350,xaxis_title=None,yaxis_title=None,margin=dict(l=10,r=15,t=30,b=15),yaxis_rangemode="tozero")
     st.plotly_chart(fig2, width="stretch")
