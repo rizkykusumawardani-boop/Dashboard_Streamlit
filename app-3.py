@@ -7,7 +7,7 @@ from pathlib import Path
 #Pengaturan Halaman
 col1, col2 = st.columns([1, 8])
 with col1:
-    st.image("logo.png", width=100)
+    st.image("p.webp", width=100)
 with col2:
     st.title("Dashboard Penjualan")
     st.caption("Sales Performance Analysis | Januari–Juni 2026")
