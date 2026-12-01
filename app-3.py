@@ -25,13 +25,14 @@ def load_data():
 data = load_data()
 
 #Membuat Filter Dashboard
-col1, col2 = st.columns(2)
-pilih_cabang = col1.selectbox("Pilih Cabang",["Semua"] + sorted(data["Nama_Cabang"].unique().tolist()))
-pilih_kategori = col2.selectbox("Pilih Kategori",["Semua"] + sorted(data["Kategori"].unique().tolist()))
+st.sidebar.header("Filter Dashboard")
+pilih_cabang = st.sidebar.selectbox("Pilih Cabang",["Semua"] + sorted(data["Nama_Cabang"].unique().tolist()))
+pilih_kategori = st.sidebar.selectbox("Pilih Kategori",["Semua"] + sorted(data["Kategori"].unique().tolist()))
+# Memfilter Data
 df = data.copy()
 if pilih_cabang != "Semua":df = df[df["Nama_Cabang"] == pilih_cabang]
 if pilih_kategori != "Semua":df = df[df["Kategori"] == pilih_kategori]
-    
+
 # Fungsi format angka Indonesia
 def format_angka(angka):
     return f"{angka:,.0f}".replace(",", ".")
